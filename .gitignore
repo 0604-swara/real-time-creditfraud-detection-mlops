@@ -1,0 +1,11 @@
+# Ignore dataset
+data/
+.ipynb_checkpoints/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
